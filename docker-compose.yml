@@ -1,0 +1,9 @@
+services:
+  api:
+    image: ghcr.io/rafaelvaz-arch/projeto-integracao-devops:latest
+    ports:
+      - "8080:8080"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Production
+      - APP_ENV=DockerCompose
+    restart: unless-stopped
